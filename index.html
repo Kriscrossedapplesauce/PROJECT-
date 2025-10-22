@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Q1 Project</title>
+	<style>
+		body{
+			background-size: cover;
+			font-family: Arial, sans-serif;
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			min-height: 100vh;
+			padding: 20px;
+			text-align: left;
+		}
+		h2{text-align: center;
+			margin-bottom: 20px;
+			background-color: slateblue;
+			color: white;
+		}
+		h3{text-align: center;
+			margin-bottom: 20px;
+			background-color: slateblue;
+			color: white;
+		}
+		h4{text-align: center;
+			margin-bottom: 20px;
+			background-color: slateblue;
+			color: white;
+		}
+		label{
+			font-weight: bold;
+			margin: 10px 0 5px;
+			display: block;
+		}
+		input,select,textarea,button{
+			width: 100%;
+			padding: 8px;
+			margin-bottom: 15px;
+			border: 1px solid #ccc;
+			border-radius: 5px;
+			font-size: 14px;
+		}
+		.option-label{	
+			display: inline-flex;
+			align-items: center;
+			margin-right:10px;
+			font-weight: normal;
+
+		}
+		.option-label input{
+			margin-right: 5px;
+			width: auto;
+		}
+		input[type="submit"],
+		button{
+			background: steelblue;
+			color: white;
+			cursor: pointer;
+			border: none;
+			transition: background 0,3s;
+		}
+		.form-buttons{
+			display: flex;
+			justify-content: space-between;
+			gap: 10px;
+		}
+		.container{
+			background-color: white;
+			padding: 20px 30px;
+			border-radius: 10px;
+			width: 50%;
+			max-width: 100%;
+			color:black;
+			border: 5px solid #000000;
+		}
+	</style>
+</head>
+<body>
+		<div class="container">
+			<h2>About me</h2>
+			<p>Hello, I'm Kris an OBMC Student in Grade 9. I'm learning how to design a graph and web page.</p>
+			<h3>My Works</h3>
+			<p>I'll be putting two links of the websites I have designed to showcase my work.</p>
+			<a href="file:///Users/krisss25/Desktop/ICT%209/Angeles_ICT9Emerald_Q1Drill1_Bucad_Kris.html">My Slambook</a>
+			<a href="file:///Users/krisss25/Desktop/ICT%209/Angeles_ICT9Emerald_Q1SW1_Bucad_Kristoff.html">My Top 3 movies</a>
+			<h4>Contact me</h4>
+			<form>
+				<label for="text">Your Name</label>
+				<input type="text" id="text" name="text"><br>
+
+	
+
+				<label for="email">Your Email</label>
+				<input type="email" id="email" name="email"><br>
+
+				<label>How did you find me?</label>
+
+				<label class="option-label"> <input type="radio" id="option1" name="radio" value="1">Instagram</label>
+
+				<label class="option-label"> <input type="radio" id="option2" name="radio" value="2">Discord</label>
+
+				<label class="option-label"> <input type="radio" id="option3" name="radio" value="3">Facebook</label>
+
+				<label class="option-label"> <input type="radio" id="option3" name="radio" value="4">YouTube</label>
+
+				<label class="option-label"> <input type="radio" id="option3" name="radio" value="5">Google</label>
+
+				<label class="option-label"> <input type="radio" id="option3" name="radio" value="6">From Friends</label><br>
+
+		
+				<label>What are the services you're interested in?</label>
+
+				<label class="option-label"> <input type="checkbox" id="box1" name="checkbox" value="Robotics">Robotics</label>
+
+				<label class="option-label"> <input type="checkbox" id="box2" name="checkbox" value="Web Design">Web Design</label>
+
+				<label class="option-label"> <input type="checkbox" id="box3" name="checkbox" value="Graphic Design">Graphic Design</label><br>
+
+				<label for="dropdown">Rate my Portfolio!</label>
+				<select id="dropdown" name="dropdown">
+					<option value="option1">~Select Rating~</option>
+					<option value="option2">1/10</option>
+					<option value="option3">2/10</option>
+					<option value="option4">3/10</option>
+					<option value="option5">4/10</option>
+					<option value="option6">5/10</option>
+					<option value="option7">6/10</option>
+					<option value="option8">7/10</option>
+					<option value="option9">8/10</option>
+					<option value="option10">9/10</option>
+					<option value="option11">10/10<option>
+				</select><br>
+		
+			
+				<label for="textarea">Any feedback about it? (optional)</label>
+				<textarea id="textarea" name="textarea" rows="10"></textarea>
+
+				<div class="form buttons">
+					<input type="Submit" value="Submit">
+				</div>
+				<ol>
+			</form>
+		</div>
+</body>
+</html>
